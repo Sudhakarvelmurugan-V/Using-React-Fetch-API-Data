@@ -150,7 +150,7 @@ http://localhost:5173
 
 🐙 GitHub Repository
 
-💻 Source Code: "View GitHub Repository" (YOUR_GITHUB_REPOSITORY_URL)
+💻 Source Code: "View GitHub Repository"( https://sudhakarvelmurugan-v.github.io/Using-React-Fetch-API-Data/ )
 
 Linkedin Profile:
 
