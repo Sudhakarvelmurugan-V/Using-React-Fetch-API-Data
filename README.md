@@ -144,9 +144,9 @@ http://localhost:5173
 
 «Note: Add your actual project screenshots inside a "screenshots" folder and update the image paths if needed.»
 
-🌍 Live Demo
+🌍 Live Demo in Vercel:
 
-🚀 Deployed Application: "View Live Project" (YOUR_NETLIFY_DEPLOYED_URL)
+🚀 Deployed Application: "View Live Project" (https://using-react-fetch-api-data-b6ld.vercel.app/)
 
 🐙 GitHub Repository
 
